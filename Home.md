@@ -1,10 +1,10 @@
 # Welcome to the R Training wiki!
 
-##Install R
+## Install R
 https://cran.r-project.org/
 https://www.rstudio.com/products/rstudio/download3/
 
-##R Sources
+## R Sources
 https://www.datacamp.com/
 https://www.youtube.com/watch?v=eD07NznguA4
 https://cran.r-project.org/doc/contrib/Torfs+Brauer-Short-R-Intro.pdf
@@ -17,7 +17,7 @@ http://www.twotorials.com/
 https://www.tutorialspoint.com/r/index.htm
 http://swcarpentry.github.io/r-novice-gapminder/
 
-##Statistics Sources
+## Statistics Sources
 https://www.coursera.org/learn/probability-intro/
 https://d18ky98rnyall9.cloudfront.net/_ef0f4ba320a5d8bd7759404a4849a425_intro_to_r_Coursera.Rmd?Expires=1506556800&Signature=iWXyzfYkB06cIvWp~Kr9hmsKVhRqQvP5rzhPYzucXdjYX3ovQBazn4FPSyXgx2o14Ztmx0TZ3tXb7QnUkbCPVC1iVKFose~osE34OhSyYtCUWU4WbkVUqAGG8A1BPVyR1mWTE~62EbTYgs0AbqhKBCvH0jZ2WJ66DXIiksCI5NU_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A
 https://www.openintro.org/stat/videos.php
@@ -27,7 +27,7 @@ https://www.openintro.org/stat/textbook.php?stat_book=os
 https://leanpub.com/openintro-statistics/
 https://drive.google.com/file/d/0B-DHaDEbiOGkc1RycUtIcUtIelE/view
 
-##Stats and data visualization blogs
+## Stats and data visualization blogs
 http://fivethirtyeight.com/
 http://flowingdata.com/
 http://junkcharts.typepad.com/
