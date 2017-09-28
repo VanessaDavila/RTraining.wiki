@@ -1,4 +1,4 @@
-#Welcome to the R Training wiki!
+# Welcome to the R Training wiki!
 
 ##Install R
 https://cran.r-project.org/
