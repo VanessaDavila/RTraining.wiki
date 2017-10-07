@@ -110,7 +110,7 @@ In R, this is just the sum of roulette_vector and poker_vector.
 ### Calculating total winnings (3)
 Based on the previous analysis, it looks like you had a mix of good and bad days. This is not what your ego expected, and you wonder if there may be a very tiny chance you have lost money over the week in total?
 A function that helps you to answer this question is sum(). It calculates the sum of all elements of a vector. For example, to calculate the total amount of money you have lost/won with poker you do:
-total_poker <- sum(poker_vector)
+`total_poker <- sum(poker_vector)`
 
 ### Comparing total winnings
 Oops, it seems like you are losing money. Time to rethink and adapt your strategy! This will require some deeper analysis...
@@ -192,7 +192,7 @@ In R, the function rowSums() conveniently calculates the totals for each row o
 ### Adding a column for the Worldwide box office
 In the previous exercise you calculated the vector that contained the worldwide box office receipt for each of the three Star Wars movies. However, this vector is not yet part of star_wars_matrix.
 You can add a column or multiple columns to a matrix with the cbind()function, which merges matrices and/or vectors together by column. For example:
-big_matrix <- cbind(matrix1, matrix2, vector1 ...)
+`big_matrix <- cbind(matrix1, matrix2, vector1 ...)`
 
 ### Adding a row
 Just like every action has a reaction, every cbind() has an rbind(). (We admit, we are pretty bad with metaphors.)
