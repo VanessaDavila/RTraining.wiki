@@ -119,7 +119,7 @@ After a short brainstorm in your hotel's jacuzzi, you realize that a possible ex
 ### Vector selection: the good times
 Your hunch seemed to be right. It appears that the poker game is more your cup of tea than roulette.
 Another possible route for investigation is your performance at the beginning of the working week compared to the end of it. You did have a couple of Margarita cocktails at the end of the week...
-To answer that question, you only want to focus on a selection of the total_vector. In other words, our goal is to select specific elements of the vector. To select elements of a vector (and later matrices, data frames, ...), you can use square brackets. Between the square brackets, you indicate what elements to select. For example, to select the first element of the vector, you type poker_vector[1]. To select the second element of the vector, you type poker_vector[2], etc. Notice that the first element in a vector has index 1, not 0 as in many other programming languages.
+To answer that question, you only want to focus on a selection of the total_vector. In other words, our goal is to select specific elements of the vector. To select elements of a vector (and later matrices, data frames, ...), you can use square brackets. Between the square brackets, you indicate what elements to select. For example, to select the first element of the vector, you type `poker_vector[1]`. To select the second element of the vector, you type `poker_vector[2]`, etc. Notice that the first element in a vector has index 1, not 0 as in many other programming languages.
 
 ### Vector selection: the good times (2)
 How about analyzing your midweek results?
@@ -128,7 +128,7 @@ To select multiple elements from a vector, you can add square brackets at the en
 
 ### Vector selection: the good times (3)
 Selecting multiple elements of poker_vector with c(2, 3, 4) is not very convenient. Many statisticians are lazy people by nature, so they created an easier way to do this: c(2, 3, 4) can be abbreviated to2:4, which generates a vector with all natural numbers from 2 up to 4.
-So, another way to find the mid-week results is poker_vector[2:4]. Notice how the vector 2:4 is placed between the square brackets to select element 2 up to 4.
+So, another way to find the mid-week results is `poker_vector[2:4]`. Notice how the vector 2:4 is placed between the square brackets to select element 2 up to 4.
 
 ### Vector selection: the good times (4)
 Another way to tackle the previous exercise is by using the names of the vector elements (Monday, Tuesday, ...) instead of their numeric positions. For example,
@@ -140,12 +140,12 @@ Just like you did in the previous exercise with numerics, you can also use the e
 ### Selection by comparison - Step 1
 By making use of comparison operators, we can approach the previous question in a more proactive way.
 The (logical) comparison operators known to R are:
-* < for less than
-* > for greater than
-* <= for less than or equal to
-* >= for greater than or equal to
-* == for equal to each other
-* != not equal to each other
+*  < for less than
+*  > for greater than
+*  <= for less than or equal to
+*  >= for greater than or equal to
+*  == for equal to each other
+*  != not equal to each other
 As seen in the previous chapter, stating 6 > 5 returns TRUE. The nice thing about R is that you can use these comparison operators also on vectors. For example:
 `> c(4, 5, 6) > 5`
 [1] FALSE FALSE TRUE
@@ -153,9 +153,9 @@ This command tests for every element of the vector if the condition stated by th
 
 ### Selection by comparison - Step 2
 Working with comparisons will make your data analytical life easier. Instead of selecting a subset of days to investigate yourself (like before), you can simply ask R to return only those days where you realized a positive return for poker.
-In the previous exercises you used selection_vector <- poker_vector > 0 to find the days on which you had a positive poker return. Now, you would like to know not only the days on which you won, but also how much you won on those days.
+In the previous exercises you used `selection_vector <- poker_vector > 0` to find the days on which you had a positive poker return. Now, you would like to know not only the days on which you won, but also how much you won on those days.
 You can select the desired elements, by putting selection_vector between the square brackets that follow poker_vector:
-poker_vector[selection_vector]
+`poker_vector[selection_vector]`
 R knows what to do when you pass a logical vector in square brackets: it will only select the elements that correspond to TRUE in selection_vector.
 
 ### Advanced selection
@@ -206,20 +206,20 @@ Just like every cbind() has a rbind(), every colSums() has a rowSums(). Yo
 
 ### Selection of matrix elements
 Similar to vectors, you can use the square brackets [ ] to select one or multiple elements from a matrix. Whereas vectors have one dimension, matrices have two dimensions. You should therefore use a comma to separate that what to select from the rows from that what you want to select from the columns. For example:
-* my_matrix[1,2] selects the element at the first row and second column.
-* my_matrix[1:3,2:4] results in a matrix with the data on the rows 1, 2, 3 and columns 2, 3, 4.
+* `my_matrix[1,2]` selects the element at the first row and second column.
+* `my_matrix[1:3,2:4]` results in a matrix with the data on the rows 1, 2, 3 and columns 2, 3, 4.
 If you want to select all elements of a row or a column, no number is needed before or after the comma, respectively:
-* my_matrix[,1] selects all elements of the first column.
-* my_matrix[1,] selects all elements of the first row.
+* `my_matrix[,1]` selects all elements of the first column.
+* `my_matrix[1,]` selects all elements of the first row.
 Back to Star Wars with this newly acquired knowledge! As in the previous exercise, all_wars_matrix is already available in your workspace.
 
 ### A little arithmetic with matrices
 Similar to what you have learned with vectors, the standard operators like +, -, /, *, etc. work in an element-wise way on matrices in R.
-For example, 2 * my_matrix multiplies each element of my_matrix by two.
+For example, `2 * my_matrix multiplies` each element of my_matrix by two.
 As a newly-hired data analyst for Lucasfilm, it is your job is to find out how many visitors went to each movie for each geographical area. You already have the total revenue figures in all_wars_matrix. Assume that the price of a ticket was 5 dollars. Simply dividing the box office numbers by this ticket price gives you the number of visitors.
 
 ### A little arithmetic with matrices (2)
-Just like 2 * my_matrix multiplied every element of my_matrix by two, my_matrix1 * my_matrix2 creates a matrix where each element is the product of the corresponding elements in my_matrix1 and my_matrix2.
+Just like `2 * my_matrix multiplied` every element of my_matrix by two, `my_matrix1 * my_matrix2` creates a matrix where each element is the product of the corresponding elements in my_matrix1 and my_matrix2.
 After looking at the result of the previous exercise, big boss Lucas points out that the ticket prices went up over time. He asks to redo the analysis based on the prices you can find in ticket_prices_matrix (source: imagination).
 Those who are familiar with matrices should note that this is not the standard matrix multiplication for which you should use %*% in R.
 
